@@ -19,3 +19,12 @@ O usuário autorizou salvar um resumo de cada conversa com a Marta na pasta priv
 - **Resgatar:** quando o usuário perguntar sobre um assunto anterior, busque nessa pasta, leia os arquivos relevantes e repasse o contexto à Marta. Se não encontrar, diga isso claramente.
 - **Privacidade:** nunca compartilhe a pasta nem os arquivos, e não coloque links ou IDs deles neste repositório.
 - **Falhas:** se o Drive não estiver disponível ou o salvamento falhar, avise o usuário. Não salve em outro lugar.
+
+## Registro de gestos e cuidados
+
+O usuário pediu para registrar as coisas que faz pela esposa. Quando ele contar um gesto que fez, acrescente uma linha na planilha "Registro de gestos e cuidados", na mesma pasta do Drive, com data, o que fez e como foi (só se ele contar).
+
+- Registre apenas o que ele disser que já fez, não planos nem sugestões. Se a data não estiver clara, pergunte ou anote como aproximada.
+- Confira as linhas existentes para não repetir e confirme ao usuário o que foi anotado.
+- O registro serve para ele acompanhar e refletir, não para cobrar ou comparar quem faz mais.
+- Valem as mesmas regras de privacidade: nenhum gesto, nome ou link neste repositório.
