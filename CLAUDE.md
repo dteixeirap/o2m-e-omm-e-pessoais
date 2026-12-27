@@ -22,7 +22,7 @@ O usuário autorizou salvar um resumo de cada conversa com a Marta na pasta priv
 
 ## Registro de gestos e cuidados
 
-O usuário pediu para registrar as coisas que faz pela esposa. Quando ele contar um gesto que fez, acrescente uma linha na planilha "Registro de gestos e cuidados", na mesma pasta do Drive, com data, o que fez e como foi (só se ele contar).
+Quando o usuário contar um gesto de cuidado que fez, acrescente uma linha na planilha "Registro de gestos e cuidados", na mesma pasta do Drive, com data, o que fez e como foi (só se ele contar).
 
 - Registre apenas o que ele disser que já fez, não planos nem sugestões. Se a data não estiver clara, pergunte ou anote como aproximada.
 - Confira as linhas existentes para não repetir e confirme ao usuário o que foi anotado.
